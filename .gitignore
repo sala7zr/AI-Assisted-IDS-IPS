@@ -1,0 +1,12 @@
+# secrets
+.env
+
+# runtime data & trained model
+database/*.csv
+model/*.pkl
+
+# python
+__pycache__/
+*.pyc
+venv/
+.venv/
